@@ -3,7 +3,7 @@ export const availablePuzzles = [
     id: 'puzzle-18',
     title: 'Villa dei Misteri',
     brand: 'Souvenir de Pompeia',
-    pieces: 99,
+    pieces: 100,
     rating: 1,
     image: '/puzzles/pompeii.jpg',
     startDate: '2026-11-02',
