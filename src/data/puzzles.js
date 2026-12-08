@@ -1,5 +1,15 @@
 export const availablePuzzles = [
   {
+    id: 'puzzle-18',
+    title: 'Villa dei Misteri',
+    brand: 'Souvenir de Pompeia',
+    pieces: 99,
+    rating: 1,
+    image: '/puzzles/pompeii.jpg',
+    startDate: '2026-11-02',
+    endDate: '2026-11-02',
+  },
+  {
     id: 'puzzle-17',
     title: 'The Slothness of Memory',
     brand: 'Exploding Kittens',
