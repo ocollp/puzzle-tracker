@@ -26,7 +26,6 @@ function AddPuzzle() {
       brand: puzzle.brand,
       rating: puzzle.rating,
       pieces: puzzle.pieces,
-      price: puzzle.price,
       image: puzzle.image,
       startDate: puzzle.startDate,
       endDate: puzzle.endDate

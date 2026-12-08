@@ -13,7 +13,7 @@ Obre [http://localhost:5173/puzzle-tracker/](http://localhost:5173/puzzle-tracke
 
 ## Afegir o editar puzzles
 
-Les dades viuen a [`src/data/puzzles.js`](src/data/puzzles.js). Per a cada puzzle pots canviar `title`, `brand`, `pieces`, `rating`, `price`, les dates i `image`. Els fitxers d'imatge van a `public/puzzles/`.
+Les dades viuen a [`src/data/puzzles.js`](src/data/puzzles.js). Per a cada puzzle pots canviar `title`, `brand`, `pieces`, `rating`, les dates i `image`. Els fitxers d'imatge van a `public/puzzles/`.
 
 ## Compilar una versió final
 
