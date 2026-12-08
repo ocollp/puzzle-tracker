@@ -7,6 +7,8 @@ export const availablePuzzles = [
     pieces: 500,
     rating: 3,
     image: '/puzzles/slothness-of-memory.jpg',
+    startDate: '2026-11-10',
+    endDate: '2026-11-18',
   },
   {
     id: 'puzzle-13',
