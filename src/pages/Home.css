@@ -10,3 +10,4 @@
 
 .title-row{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px}.title-row h3{min-width:0;overflow-wrap:break-word}.piece-count{flex-shrink:0;white-space:nowrap;font-size:12px;font-weight:500;color:#626b57;font-variant-numeric:tabular-nums}@media(max-width:700px){.columns-2 .title-row{gap:4px 8px}.columns-2 .piece-count{font-size:11px}}
 .puzzles-grid{align-items:start}
+.collection .results-bar>p{white-space:nowrap}.collection .view-controls select{-webkit-appearance:none;appearance:none;max-width:none;min-height:44px;font-size:13px;padding:5px 26px 5px 8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23626b57' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2 2 4 4 4-4'/%3E%3C/svg%3E") no-repeat right 8px center}
